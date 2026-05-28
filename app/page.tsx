@@ -159,7 +159,7 @@ export default function Home() {
           ))}
         </div>
         <div className="ctaRow">
-          <a className="btn" href="https://line.me/ti/p/@yourlineid" target="_blank" rel="noreferrer">加 LINE 預約社群健診</a>
+          <a className="btn" href="https://line.me/ti/p/@526sbuxq" target="_blank" rel="noreferrer">加 LINE 預約社群健診</a>
           <button className="btn secondary" onClick={() => window.print()}>列印／另存 PDF</button>
           <button className="btn secondary" onClick={reset}>重新健檢</button>
         </div>
